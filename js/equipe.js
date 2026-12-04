@@ -141,6 +141,8 @@ function acompanharEquipe(numero) {
     });
 }
 
+const leaveTeamButton = document.getElementById("leave-team-button");
+
 // Atualizar informações na tela
 function atualizarCentral(dados) {
     const dossieAtual = Number(dados.dossieAtual) || 0;
@@ -191,6 +193,23 @@ function atualizarCentral(dados) {
 
 // Recuperar equipe já identificada
 const equipeSalva = localStorage.getItem("equipeSelecionada");
+
+// Sair da equipe
+leaveTeamButton.addEventListener("click", () => {
+    localStorage.removeItem("equipeSelecionada");
+
+    selectedTeam = null;
+
+    missionSection.classList.add("hidden");
+    identificationSection.classList.remove("hidden");
+
+    teamOptions.forEach((option) => {
+        option.classList.remove("selected");
+    });
+
+    selectionMessage.textContent = "SELECIONE SUA EQUIPE.";
+    enterButton.disabled = true;
+});
 
 if (equipeSalva) {
     mostrarCentral(equipeSalva);

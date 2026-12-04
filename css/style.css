@@ -1381,3 +1381,19 @@ footer a {
 .hidden {
     display: none !important;
 }
+
+.leave-team-button {
+    margin: 15px 0;
+    padding: 10px 16px;
+    border: 1px solid var(--line);
+    background: transparent;
+    color: var(--red);
+    font-family: inherit;
+    font-size: 11px;
+    letter-spacing: 1px;
+    cursor: pointer;
+}
+
+.leave-team-button:hover {
+    background: rgba(130, 50, 40, 0.08);
+}
