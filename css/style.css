@@ -1320,3 +1320,64 @@ footer a {
 .hidden {
     display: none !important;
 }
+
+
+
+/* ORDENS DE INVESTIGAÇÃO */
+
+.mission-instructions {
+    margin: 28px 0;
+    padding: 22px;
+    border: 1px solid var(--line);
+    background: rgba(255, 255, 255, 0.16);
+}
+
+.instruction-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    padding-bottom: 14px;
+    border-bottom: 1px dashed var(--line);
+}
+
+.instruction-header > span:last-child {
+    font-family: 'Special Elite', serif;
+    color: var(--red);
+}
+
+.mission-instructions h2 {
+    margin: 22px 0;
+    font-family: 'Special Elite', serif;
+}
+
+.instruction-block {
+    margin: 22px 0;
+}
+
+.instruction-block > span,
+.instruction-warning > span {
+    font-size: 10px;
+    letter-spacing: 1px;
+    font-weight: bold;
+    color: var(--red);
+}
+
+.instruction-block p,
+.instruction-warning p {
+    font-size: 14px;
+    line-height: 1.7;
+    margin-top: 9px;
+}
+
+.instruction-warning {
+    margin-top: 25px;
+    padding: 16px;
+    border-left: 3px solid var(--red);
+    background: rgba(130, 50, 40, 0.06);
+}
+
+.hidden {
+    display: none !important;
+}
