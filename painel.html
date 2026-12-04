@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quadro de Investigação | Operação República</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dashboard-body">
+
+    <div class="top-bar">
+        <span>ARQUIVO CENTRAL</span>
+        <span>QUADRO DE INVESTIGAÇÃO</span>
+        <span>1927</span>
+    </div>
+
+    <main class="container dashboard-container">
+
+        <header class="document-header">
+            <div class="classification">ACOMPANHAMENTO PÚBLICO</div>
+            <p class="document-number">OPERAÇÃO Nº 1927-0047</p>
+        </header>
+
+        <section class="dashboard-header">
+            <div>
+                <p class="eyebrow">ARQUIVO CENTRAL • MONITORAMENTO</p>
+                <h1>QUADRO DE<br><span>INVESTIGAÇÃO</span></h1>
+            </div>
+
+            <div class="live-indicator">
+                <span class="live-dot"></span>
+                ATUALIZAÇÃO EM TEMPO REAL
+            </div>
+        </section>
+
+        <section class="timer-panel">
+            <div>
+                <span class="panel-label">TEMPO DE OPERAÇÃO</span>
+                <strong id="public-timer">00:00:00</strong>
+            </div>
+
+            <div class="operation-status">
+                <span class="panel-label">ESTADO DO JOGO</span>
+                <strong id="public-status">AGUARDANDO INÍCIO</strong>
+            </div>
+        </section>
+
+        <section class="public-overview">
+            <div class="public-stat">
+                <span>EQUIPES</span>
+                <strong id="total-teams">04</strong>
+            </div>
+
+            <div class="public-stat">
+                <span>EM INVESTIGAÇÃO</span>
+                <strong id="active-teams">00</strong>
+            </div>
+
+            <div class="public-stat">
+                <span>CONCLUÍDAS</span>
+                <strong id="finished-teams">00</strong>
+            </div>
+        </section>
+
+        <section class="public-team-section">
+            <div class="dashboard-section-title">
+                <h2>ANDAMENTO DAS EQUIPES</h2>
+                <span>REGISTROS ATUALIZADOS</span>
+            </div>
+
+            <div id="public-team-grid" class="public-team-grid">
+
+                <article class="public-team-card">
+                    <span class="record-label">REGISTRO Nº 001</span>
+                    <h3>EQUIPE 01</h3>
+                    <p>Carregando registro...</p>
+                </article>
+
+                <article class="public-team-card">
+                    <span class="record-label">REGISTRO Nº 002</span>
+                    <h3>EQUIPE 02</h3>
+                    <p>Carregando registro...</p>
+                </article>
+
+                <article class="public-team-card">
+                    <span class="record-label">REGISTRO Nº 003</span>
+                    <h3>EQUIPE 03</h3>
+                    <p>Carregando registro...</p>
+                </article>
+
+                <article class="public-team-card">
+                    <span class="record-label">REGISTRO Nº 004</span>
+                    <h3>EQUIPE 04</h3>
+                    <p>Carregando registro...</p>
+                </article>
+
+            </div>
+        </section>
+
+        <footer>
+            <span>ARQUIVO Nº 1927-0047</span>
+            <span>QUADRO DE ACOMPANHAMENTO</span>
+        </footer>
+
+    </main>
+
+    <script type="module" src="js/painel.js"></script>
+</body>
+</html>

@@ -1,0 +1,190 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Central da Equipe | Operação República</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="top-bar">
+        <span>ARQUIVO CENTRAL</span>
+        <span>SETOR DE INVESTIGAÇÃO</span>
+        <span>1927</span>
+    </div>
+
+    <main class="container team-container">
+
+        <header class="document-header">
+            <div class="classification">ACESSO RESTRITO</div>
+            <p class="document-number">REGISTRO Nº 001 — CENTRAL DE INVESTIGAÇÃO</p>
+        </header>
+
+        <section id="identification-section" class="team-content">
+            <p class="eyebrow">REGISTRO DE PARTICIPANTES</p>
+            <h2>Identificação<br>da equipe</h2>
+
+            <p class="team-description">
+                Identifique o grupo responsável pelo acesso a este terminal.
+            </p>
+
+            <div class="team-grid">
+                <button class="team-option" data-team="1">
+                    <span class="team-number">01</span>
+                    <span class="team-name">EQUIPE 01</span>
+                    <span class="team-status">AGUARDANDO IDENTIFICAÇÃO</span>
+                </button>
+
+                <button class="team-option" data-team="2">
+                    <span class="team-number">02</span>
+                    <span class="team-name">EQUIPE 02</span>
+                    <span class="team-status">AGUARDANDO IDENTIFICAÇÃO</span>
+                </button>
+
+                <button class="team-option" data-team="3">
+                    <span class="team-number">03</span>
+                    <span class="team-name">EQUIPE 03</span>
+                    <span class="team-status">AGUARDANDO IDENTIFICAÇÃO</span>
+                </button>
+
+                <button class="team-option" data-team="4">
+                    <span class="team-number">04</span>
+                    <span class="team-name">EQUIPE 04</span>
+                    <span class="team-status">AGUARDANDO IDENTIFICAÇÃO</span>
+                </button>
+            </div>
+
+            <p id="selection-message" class="selection-message">
+                NENHUMA EQUIPE SELECIONADA.
+            </p>
+
+            <button id="enter-button" class="confirm-button" disabled>
+                CONFIRMAR IDENTIFICAÇÃO →
+            </button>
+        </section>
+
+        <section id="mission-section" class="mission-section hidden">
+
+            <p class="eyebrow">TERMINAL DE INVESTIGAÇÃO</p>
+
+            <h2>Central de<br>operações</h2>
+
+            <div class="team-identification">
+                <span>TERMINAL IDENTIFICADO</span>
+                <strong id="current-team">EQUIPE 01</strong>
+            </div>
+
+            <p class="team-description">
+                Sua equipe está registrada. Os arquivos serão disponibilizados
+                conforme as instruções da organização.
+            </p>
+
+            <div class="mission-notice">
+                <span class="notice-label">COMUNICADO OFICIAL</span>
+                <h3 id="mission-status">AGUARDANDO AUTORIZAÇÃO</h3>
+                <p>
+                    Nenhum dossiê foi liberado até o momento.
+                    Aguarde a autorização do responsável pela operação.
+                </p>
+            </div>
+
+            
+<div id="mission-instructions" class="mission-instructions hidden">
+
+    <div class="instruction-header">
+        <span class="notice-label">ORDEM DE INVESTIGAÇÃO</span>
+        <span id="current-dossier-number">DOSSIÊ 001</span>
+    </div>
+
+    <h2 id="dossier-title">Título do dossiê</h2>
+
+    <div class="instruction-block">
+        <span>01 — SUA MISSÃO</span>
+        <p id="dossier-mission"></p>
+    </div>
+
+    <div class="instruction-block">
+        <span>02 — ORDEM DE INVESTIGAÇÃO</span>
+        <p id="dossier-tasks"></p>
+    </div>
+
+    <div class="instruction-block">
+        <span>03 — MATERIAIS DISPONÍVEIS</span>
+        <p id="dossier-materials"></p>
+    </div>
+
+    <div class="instruction-block">
+        <span>04 — ENTREGA DA SOLUÇÃO</span>
+        <p id="dossier-delivery"></p>
+    </div>
+
+    <div class="instruction-warning">
+        <span>ATENÇÃO, INVESTIGADORES</span>
+        <p id="dossier-warning"></p>
+    </div>
+
+</div>
+
+
+            <div class="dossier-heading">
+                <h3>ÍNDICE DE DOSSIÊS</h3>
+                <span>04 REGISTROS</span>
+            </div>
+
+            <div class="dossier-list">
+                <div class="dossier-card">
+                    <span class="dossier-number">001</span>
+                    <div>
+                        <strong>DOSSIÊ 001</strong>
+                        <p>Aguardando liberação</p>
+                    </div>
+                    <span class="dossier-lock">BLOQUEADO</span>
+                </div>
+
+                <div class="dossier-card">
+                    <span class="dossier-number">002</span>
+                    <div>
+                        <strong>DOSSIÊ 002</strong>
+                        <p>Aguardando liberação</p>
+                    </div>
+                    <span class="dossier-lock">BLOQUEADO</span>
+                </div>
+
+                <div class="dossier-card">
+                    <span class="dossier-number">003</span>
+                    <div>
+                        <strong>DOSSIÊ 003</strong>
+                        <p>Aguardando liberação</p>
+                    </div>
+                    <span class="dossier-lock">BLOQUEADO</span>
+                </div>
+
+                <div class="dossier-card">
+                    <span class="dossier-number">004</span>
+                    <div>
+                        <strong>DOSSIÊ 004</strong>
+                        <p>Aguardando liberação</p>
+                    </div>
+                    <span class="dossier-lock">BLOQUEADO</span>
+                </div>
+            </div>
+
+            <p class="system-note">
+                A liberação de novos arquivos depende da validação
+                da etapa anterior pela organização.
+            </p>
+
+        </section>
+
+        <footer>
+            <span>ARQUIVO Nº 1927-0047</span>
+            <a href="index.html">← VOLTAR AO INÍCIO</a>
+        </footer>
+
+    </main>
+
+    <script type="module" src="js/equipe.js"></script>
+</body>
+</html>

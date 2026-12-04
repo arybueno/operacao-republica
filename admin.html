@@ -1,0 +1,289 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Central de Controle | Operação República</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="top-bar">
+        <span>ARQUIVO CENTRAL</span>
+        <span>TERMINAL DA ORGANIZAÇÃO</span>
+        <span>1927</span>
+    </div>
+
+    <main class="container admin-container">
+
+        <header class="document-header">
+            <div class="classification">DOCUMENTO DE ACESSO RESTRITO</div>
+            <p class="document-number">REGISTRO CENTRAL Nº 0047</p>
+        </header>
+
+        <section class="admin-heading">
+            <p class="eyebrow">OPERAÇÃO REPÚBLICA • SISTEMA DE CONTROLE</p>
+            <h1>CENTRAL DE<br><span>INVESTIGAÇÃO</span></h1>
+            <p>Registro e acompanhamento das equipes participantes.</p>
+        </section>
+
+        <section class="admin-operation">
+            <div>
+                <span class="panel-label">ESTADO DA OPERAÇÃO</span>
+                <h2 id="admin-status">AGUARDANDO INÍCIO</h2>
+            </div>
+
+            <div class="admin-buttons">
+                <button class="primary-button" id="start-button">
+                    INICIAR JOGO
+                </button>
+                <button class="secondary-button" id="finish-button">
+                    ENCERRAR JOGO
+                </button>
+            </div>
+        </section>
+
+        <section class="admin-section">
+            <div class="admin-section-title">
+                <h2>REGISTRO DAS EQUIPES</h2>
+                <span>04 EQUIPES</span>
+            </div>
+
+            <div class="admin-team-list">
+
+                <article class="admin-team-record" data-team="1">
+                    <div class="record-heading">
+                        <div>
+                            <span class="record-label">REGISTRO Nº 001</span>
+                            <h3>EQUIPE 01</h3>
+                        </div>
+                        <span class="record-status" id="status-label-1">AGUARDANDO</span>
+                    </div>
+
+                    <div class="record-fields">
+                        <div class="record-field">
+                            <label for="dossier-1">DOSSIÊ ATUAL</label>
+                            <select id="dossier-1">
+                                <option value="0">Nenhum</option>
+                                <option value="1">001 — A eleição que não deveria existir</option>
+                                <option value="2">002 — O jornal censurado</option>
+                                <option value="3">003 — O País em Revolta</option>
+                                <option value="4">004 — Dossiê 004</option>
+                            </select>
+                        </div>
+
+                        <div class="record-field">
+                            <label for="status-1">STATUS</label>
+                            <select id="status-1">
+                                <option value="aguardando">Aguardando</option>
+                                <option value="investigando">Em investigação</option>
+                                <option value="validacao">Aguardando validação</option>
+                                <option value="concluido">Concluído</option>
+                            </select>
+                        </div>
+
+                        <div class="record-field">
+                            <label for="points-1">PONTUAÇÃO</label>
+                            <input id="points-1" type="number" min="0" value="0">
+                        </div>
+
+                        <div class="record-field">
+                            <label for="clues-1">PISTAS UTILIZADAS</label>
+                            <input id="clues-1" type="number" min="0" value="0">
+                        </div>
+
+                        <div class="record-field">
+                            <label for="errors-1">RESPOSTAS ERRADAS</label>
+                            <input id="errors-1" type="number" min="0" value="0">
+                        </div>
+
+                        <div class="record-field full-field">
+                            <label for="notes-1">OBSERVAÇÕES</label>
+                            <textarea id="notes-1" rows="2" placeholder="Anotações da organização..."></textarea>
+                        </div>
+                    </div>
+
+                    <button class="save-record" data-team="1">SALVAR REGISTRO</button>
+                </article>
+
+                <article class="admin-team-record" data-team="2">
+                    <div class="record-heading">
+                        <div>
+                            <span class="record-label">REGISTRO Nº 002</span>
+                            <h3>EQUIPE 02</h3>
+                        </div>
+                        <span class="record-status" id="status-label-2">AGUARDANDO</span>
+                    </div>
+
+                    <div class="record-fields">
+                        <div class="record-field">
+                            <label for="dossier-2">DOSSIÊ ATUAL</label>
+                            <select id="dossier-2">
+                                <option value="0">Nenhum</option>
+                                <option value="1">001 — A eleição que não deveria existir</option>
+                                <option value="2">002 — O jornal censurado</option>
+                                <option value="3">003 — O País em Revolta</option>
+                                <option value="4">004 — Dossiê 004</option>
+                            </select>
+                        </div>
+
+                        <div class="record-field">
+                            <label for="status-2">STATUS</label>
+                            <select id="status-2">
+                                <option value="aguardando">Aguardando</option>
+                                <option value="investigando">Em investigação</option>
+                                <option value="validacao">Aguardando validação</option>
+                                <option value="concluido">Concluído</option>
+                            </select>
+                        </div>
+
+                        <div class="record-field">
+                            <label for="points-2">PONTUAÇÃO</label>
+                            <input id="points-2" type="number" min="0" value="0">
+                        </div>
+
+                        <div class="record-field">
+                            <label for="clues-2">PISTAS UTILIZADAS</label>
+                            <input id="clues-2" type="number" min="0" value="0">
+                        </div>
+
+                        <div class="record-field">
+                            <label for="errors-2">RESPOSTAS ERRADAS</label>
+                            <input id="errors-2" type="number" min="0" value="0">
+                        </div>
+
+                        <div class="record-field full-field">
+                            <label for="notes-2">OBSERVAÇÕES</label>
+                            <textarea id="notes-2" rows="2" placeholder="Anotações da organização..."></textarea>
+                        </div>
+                    </div>
+
+                    <button class="save-record" data-team="2">SALVAR REGISTRO</button>
+                </article>
+
+                <article class="admin-team-record" data-team="3">
+                    <div class="record-heading">
+                        <div>
+                            <span class="record-label">REGISTRO Nº 003</span>
+                            <h3>EQUIPE 03</h3>
+                        </div>
+                        <span class="record-status" id="status-label-3">AGUARDANDO</span>
+                    </div>
+
+                    <div class="record-fields">
+                        <div class="record-field">
+                            <label for="dossier-3">DOSSIÊ ATUAL</label>
+                            <select id="dossier-3">
+                                <option value="0">Nenhum</option>
+                                <option value="1">001 — A eleição que não deveria existir</option>
+                                <option value="2">002 — O jornal censurado</option>
+                                <option value="3">003 — O País em Revolta</option>
+                                <option value="4">004 — Dossiê 004</option>
+                            </select>
+                        </div>
+
+                        <div class="record-field">
+                            <label for="status-3">STATUS</label>
+                            <select id="status-3">
+                                <option value="aguardando">Aguardando</option>
+                                <option value="investigando">Em investigação</option>
+                                <option value="validacao">Aguardando validação</option>
+                                <option value="concluido">Concluído</option>
+                            </select>
+                        </div>
+
+                        <div class="record-field">
+                            <label for="points-3">PONTUAÇÃO</label>
+                            <input id="points-3" type="number" min="0" value="0">
+                        </div>
+
+                        <div class="record-field">
+                            <label for="clues-3">PISTAS UTILIZADAS</label>
+                            <input id="clues-3" type="number" min="0" value="0">
+                        </div>
+
+                        <div class="record-field">
+                            <label for="errors-3">RESPOSTAS ERRADAS</label>
+                            <input id="errors-3" type="number" min="0" value="0">
+                        </div>
+
+                        <div class="record-field full-field">
+                            <label for="notes-3">OBSERVAÇÕES</label>
+                            <textarea id="notes-3" rows="2" placeholder="Anotações da organização..."></textarea>
+                        </div>
+                    </div>
+
+                    <button class="save-record" data-team="3">SALVAR REGISTRO</button>
+                </article>
+
+                <article class="admin-team-record" data-team="4">
+                    <div class="record-heading">
+                        <div>
+                            <span class="record-label">REGISTRO Nº 004</span>
+                            <h3>EQUIPE 04</h3>
+                        </div>
+                        <span class="record-status" id="status-label-4">AGUARDANDO</span>
+                    </div>
+
+                    <div class="record-fields">
+                        <div class="record-field">
+                            <label for="dossier-4">DOSSIÊ ATUAL</label>
+                            <select id="dossier-4">
+                                <option value="0">Nenhum</option>
+                                <option value="1">001 — A eleição que não deveria existir</option>
+                                <option value="2">002 — O jornal censurado</option>
+                                <option value="3">003 — O País em Revolta</option>
+                                <option value="4">004 — Dossiê 004</option>
+                            </select>
+                        </div>
+
+                        <div class="record-field">
+                            <label for="status-4">STATUS</label>
+                            <select id="status-4">
+                                <option value="aguardando">Aguardando</option>
+                                <option value="investigando">Em investigação</option>
+                                <option value="validacao">Aguardando validação</option>
+                                <option value="concluido">Concluído</option>
+                            </select>
+                        </div>
+
+                        <div class="record-field">
+                            <label for="points-4">PONTUAÇÃO</label>
+                            <input id="points-4" type="number" min="0" value="0">
+                        </div>
+
+                        <div class="record-field">
+                            <label for="clues-4">PISTAS UTILIZADAS</label>
+                            <input id="clues-4" type="number" min="0" value="0">
+                        </div>
+
+                        <div class="record-field">
+                            <label for="errors-4">RESPOSTAS ERRADAS</label>
+                            <input id="errors-4" type="number" min="0" value="0">
+                        </div>
+
+                        <div class="record-field full-field">
+                            <label for="notes-4">OBSERVAÇÕES</label>
+                            <textarea id="notes-4" rows="2" placeholder="Anotações da organização..."></textarea>
+                        </div>
+                    </div>
+
+                    <button class="save-record" data-team="4">SALVAR REGISTRO</button>
+                </article>
+
+            </div>
+        </section>
+
+        <p id="save-message" class="save-message" aria-live="polite"></p>
+
+        <footer>
+            <span>ARQUIVO Nº 1927-0047</span>
+            <span>USO EXCLUSIVO DA ORGANIZAÇÃO</span>
+        </footer>
+
+    </main>
+
+    <script type="module" src="js/admin.js"></script>
+</body>
+</html>
